@@ -1,0 +1,22 @@
+{
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal"
+    },
+    "preview": {
+      "distribution": "internal"
+    },
+    "production": {
+      "releaseChannel": "production",
+      "developmentClient": false,
+      "android": {
+        "buildType": "apk"
+      },
+      "distribution": "store"
+    },
+    "release": {
+      "distribution": "internal"
+    }
+  }
+}

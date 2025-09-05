@@ -1,0 +1,67 @@
+{
+  "expo": {
+    "name": "eletroagro1",
+    "slug": "eletroagro1",
+    "owner": "eletroagro",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.seudominio.eletroagro1"
+    },
+    "android": {
+      "permissions": ["CAMERA", "READ_EXTERNAL_STORAGE", "WRITE_EXTERNAL_STORAGE"],
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.eletroagro.eletroagro"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "onesignal-expo-plugin",
+        {
+          "mode": "production"
+        }
+      ]
+    ],
+    
+    "extra": {
+      "react-native-google-mobile-ads": {
+        "android_app_id": "ca-app-pub-5355278598143076~3504810015"
+      },
+      "oneSignalAppId": "47e68d97-87ec-4f3f-a478-fdc9d57be42f",
+      "projectId": "439c366f-676f-43c7-9594-5eaf1fd1e306",
+      "eas": {
+        "projectId": "439c366f-676f-43c7-9594-5eaf1fd1e306",
+        "experimental": {
+          "ios": {
+            "appExtensions": [
+              {
+                "targetName": "OneSignalNotificationServiceExtension",
+                "bundleIdentifier": "com.eletroagro.eletroagro.OneSignalNotificationServiceExtension",
+                "entitlements": {
+                  "com.apple.security.application-groups": [
+                    "group.com.eletroagro.eletroagro.onesignal"
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+
+  
+}

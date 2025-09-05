@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "893374823998",
+    "project_id": "eletro-agro-25ade",
+    "storage_bucket": "eletro-agro-25ade.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:893374823998:android:6eafb989f898b0d3939b6f",
+        "android_client_info": {
+          "package_name": "com.eletroagro.eletroagro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaUMa4EUtm9CmdpdyVN0BiG6iAYD70u-Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
